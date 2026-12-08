@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لوحة المستخدم | Smart Roadside</title>
+  <link rel="icon" href="images/logo.svg">
+  <!-- Bootstrap 5 (نسخة RTL للعربي) + أيقونات + خط Cairo -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- تنسيقنا -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <!-- ===== النافبار ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-pro sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.svg" alt="logo" width="34" height="34" class="me-2">Smart <span>Roadside</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#services">خدماتنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">عن المشروع</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contact">تواصل معنا</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2"><span class="text-white-50 small d-none d-lg-inline"><i class="bi bi-person-circle"></i> أهلاً بيك</span><a href="index.html" class="btn btn-sm btn-outline-light px-3">خروج</a></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== رأس اللوحة ===== -->
+  <section class="dash-header">
+    <div class="container d-flex align-items-center gap-3">
+      <i class="bi bi-person-circle display-4 text-warning"></i>
+      <div><h2 class="fw-bold mb-0">لوحة المستخدم</h2><div class="opacity-75">اطلب مساعدة وتابع طلباتك</div></div>
+    </div>
+  </section>
+  <div class="container dash-stats"><div class="row g-3"><div class="col-4"><div class="stat-box"><h3>3</h3><p>طلبات حالية</p></div></div><div class="col-4"><div class="stat-box"><h3>12</h3><p>طلبات مكتملة</p></div></div><div class="col-4"><div class="stat-box"><h3>2</h3><p>عروض ونش</p></div></div></div></div>
+
+
+  <div class="container py-4">
+    <ul class="nav nav-pills nav-fill mb-4 gap-2">
+      <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tabMech"><i class="bi bi-tools"></i> ميكانيكي</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabTow"><i class="bi bi-truck"></i> ونش</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabParts"><i class="bi bi-gear-fill"></i> قطع غيار</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabMine"><i class="bi bi-list-check"></i> طلباتي</button></li>
+    </ul>
+
+    <div class="tab-content">
+
+      <!-- طلب ميكانيكي -->
+      <div class="tab-pane fade show active" id="tabMech">
+        <div class="card p-4">
+          <h5 class="fw-bold mb-3">اطلب ميكانيكي متنقل</h5>
+          <form class="demo-form" data-msg="تم إرسال طلبك ✅ هنبلغك أول ما ميكانيكي يقبله">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">نوع المشكلة</label>
+                <select class="form-select">
+                  <option>بطارية فاضية</option><option>إطار مثقوب</option><option>العربية مش بتدور</option>
+                  <option>سخونة في الموتور</option><option>خلص البنزين</option><option>مشكلة تانية</option>
+                </select>
+              </div>
+              <div class="col-md-6"><label class="form-label">نوع العربية</label><input class="form-control" placeholder="مثال: هيونداي النترا 2018" required></div>
+              <div class="col-12"><label class="form-label">تفاصيل إضافية</label><textarea class="form-control" rows="2"></textarea></div>
+              <div class="col-12"><label class="form-label">مكانك</label><input class="form-control" placeholder="اكتب العنوان أو علامة مميزة" required></div>
+            </div>
+            <button class="btn btn-accent mt-3 w-100 py-2">ابعت الطلب</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- طلب ونش -->
+      <div class="tab-pane fade" id="tabTow">
+        <div class="card p-4">
+          <h5 class="fw-bold mb-1">اطلب ونش</h5>
+          <p class="text-muted small">حدد السعر اللي مناسبك، والسواقين هيبعتولك عروضهم وإنت تختار.</p>
+          <form class="demo-form" data-msg="تم إرسال طلب الونش ✅ استنى عروض السواقين">
+            <div class="row g-3">
+              <div class="col-12"><label class="form-label">مكانك الحالي</label><input class="form-control" required></div>
+              <div class="col-md-8"><label class="form-label">رايح فين؟</label><input class="form-control" placeholder="مثال: ورشة التجمع" required></div>
+              <div class="col-md-4"><label class="form-label">السعر المقترح (ج.م)</label><input type="number" class="form-control" required></div>
+              <div class="col-12"><label class="form-label">نوع العربية</label><input class="form-control" required></div>
+            </div>
+            <button class="btn btn-accent mt-3 w-100 py-2">اطلب ونش</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- قطع الغيار -->
+      <div class="tab-pane fade" id="tabParts">
+        <div class="card p-4">
+          <h5 class="fw-bold mb-3">قطع الغيار</h5>
+          <input class="form-control mb-3" id="partSearch" placeholder="🔍 ابحث باسم القطعة أو الماركة...">
+          <div class="row g-3">
+          <div class="col-md-6 col-lg-4 part-item">
+            <div class="card part-card h-100 p-3">
+              <h6 class="fw-bold mb-1">بطارية 70 أمبير</h6>
+              <div class="small text-muted mb-1">هيونداي</div>
+              <div class="small mb-2"><i class="bi bi-shop"></i> محل النور</div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="fw-bold text-success">2800 ج.م</span><span class="small text-muted">متاح: 5</span>
+              </div>
+              <button class="btn btn-accent btn-sm">اطلب القطعة</button>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 part-item">
+            <div class="card part-card h-100 p-3">
+              <h6 class="fw-bold mb-1">طقم فرامل أمامي</h6>
+              <div class="small text-muted mb-1">تويوتا</div>
+              <div class="small mb-2"><i class="bi bi-shop"></i> محل النور</div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="fw-bold text-success">950 ج.م</span><span class="small text-muted">متاح: 8</span>
+              </div>
+              <button class="btn btn-accent btn-sm">اطلب القطعة</button>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 part-item">
+            <div class="card part-card h-100 p-3">
+              <h6 class="fw-bold mb-1">فلتر زيت</h6>
+              <div class="small text-muted mb-1">كيا</div>
+              <div class="small mb-2"><i class="bi bi-shop"></i> محل الأمانة</div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="fw-bold text-success">120 ج.م</span><span class="small text-muted">متاح: 20</span>
+              </div>
+              <button class="btn btn-accent btn-sm">اطلب القطعة</button>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 part-item">
+            <div class="card part-card h-100 p-3">
+              <h6 class="fw-bold mb-1">شمعات إشعال</h6>
+              <div class="small text-muted mb-1">نيسان</div>
+              <div class="small mb-2"><i class="bi bi-shop"></i> محل الأمانة</div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="fw-bold text-success">300 ج.م</span><span class="small text-muted">متاح: 12</span>
+              </div>
+              <button class="btn btn-accent btn-sm">اطلب القطعة</button>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 part-item">
+            <div class="card part-card h-100 p-3">
+              <h6 class="fw-bold mb-1">كاوتش 195/65</h6>
+              <div class="small text-muted mb-1">ميشلان</div>
+              <div class="small mb-2"><i class="bi bi-shop"></i> محل النور</div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="fw-bold text-success">1900 ج.م</span><span class="small text-muted">متاح: 4</span>
+              </div>
+              <button class="btn btn-accent btn-sm">اطلب القطعة</button>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 part-item">
+            <div class="card part-card h-100 p-3">
+              <h6 class="fw-bold mb-1">طلمبة بنزين</h6>
+              <div class="small text-muted mb-1">شيفروليه</div>
+              <div class="small mb-2"><i class="bi bi-shop"></i> محل السلام</div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="fw-bold text-success">1100 ج.م</span><span class="small text-muted">متاح: 6</span>
+              </div>
+              <button class="btn btn-accent btn-sm">اطلب القطعة</button>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- طلباتي -->
+      <div class="tab-pane fade" id="tabMine">
+        <div class="card req-card p-3 mb-3">
+          <div class="d-flex justify-content-between"><b><i class="bi bi-tools"></i> ميكانيكي — بطارية فاضية</b><span class="badge text-bg-primary">في الطريق</span></div>
+          <div class="small text-muted">هيونداي النترا • شارع الجمهورية • من 10 دقايق</div>
+          <div class="small mt-2"><b>الميكانيكي:</b> م. محمود علي — 01000000002</div>
+        </div>
+        <div class="card req-card red p-3 mb-3">
+          <div class="d-flex justify-content-between"><b><i class="bi bi-truck"></i> ونش — التجمع ← ورشة المعادي</b><span class="badge text-bg-warning">بانتظار القبول</span></div>
+          <div class="small text-muted mb-2">كيا سيراتو • السعر المقترح: 300 ج.م</div>
+          <div class="d-flex justify-content-between align-items-center border rounded p-2">
+            <span class="small">كابتن سيد — سطحة<br><b class="text-success">350 ج.م</b></span>
+            <button class="btn btn-sm btn-success">اقبل</button>
+          </div>
+        </div>
+        <div class="card req-card green p-3">
+          <div class="d-flex justify-content-between"><b><i class="bi bi-gear-fill"></i> بطارية 70 أمبير × 1</b><span class="badge text-bg-success">تم التسليم</span></div>
+          <div class="small text-muted">محل النور • الإجمالي: 2800 ج.م</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ===== الفوتر ===== -->
+  <footer class="footer py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2 small">
+      <div>Smart Roadside Assistance Services &copy; 2026 — مشروع تخرج</div>
+      <div class="d-flex gap-3">
+        <a href="index.html">الرئيسية</a><a href="index.html#services">الخدمات</a><a href="index.html#contact">تواصل معنا</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

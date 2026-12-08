@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Roadside Assistance Services</title>
+  <link rel="icon" href="images/logo.svg">
+  <!-- Bootstrap 5 (نسخة RTL للعربي) + أيقونات + خط Cairo -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- تنسيقنا -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <!-- ===== النافبار ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-pro sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.svg" alt="logo" width="34" height="34" class="me-2">Smart <span>Roadside</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#services">خدماتنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">عن المشروع</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contact">تواصل معنا</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2"><a href="auth.html" class="btn btn-accent btn-sm px-4">دخول / تسجيل</a></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== الرئيسية (Hero) ===== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 text-center text-lg-start">
+          <span class="badge rounded-pill text-bg-warning mb-3 px-3 py-2">🚗 خدمة 24 ساعة</span>
+          <h1 class="display-5 mb-3">عربيتك عطلانة؟ <span class="grad">إحنا معاك</span> في أي مكان</h1>
+          <p class="lead mb-4">ميكانيكي متنقل، ونش، وقطع غيار... كل ده بطلب واحد من موبايلك.</p>
+          <a href="auth.html" class="btn btn-accent btn-lg px-5">ابدأ دلوقتي</a>
+          <a href="#services" class="btn btn-outline-light btn-lg px-4 ms-2">خدماتنا</a>
+        </div>
+        <div class="col-lg-6">
+          <img src="images/hero.svg" class="img-fluid rounded-4 shadow-lg float-img" alt="مساعدة على الطريق">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== شريط الأرقام ===== -->
+  <section class="stats">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-6 col-lg-3"><div class="stat-box"><h3>+500</h3><p>عميل سعيد</p></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-box"><h3>+50</h3><p>ميكانيكي متنقل</p></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-box"><h3>+30</h3><p>سائق ونش</p></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-box"><h3>24/7</h3><p>خدمة مستمرة</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== الخدمات ===== -->
+  <section class="container py-5 mt-4" id="services">
+    <div class="section-title"><h2>خدماتنا</h2></div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card svc-card">
+          <div class="img-wrap"><img src="images/mechanic.svg" alt="ميكانيكي متنقل"></div>
+          <div class="card-body text-center p-4">
+            <h5>ميكانيكي متنقل</h5>
+            <p class="text-muted small">ميكانيكي بعربيته يوصلك لحد مكانك ويصلح العطل في الطريق.</p>
+            <a href="auth.html" class="more">اطلب الخدمة <i class="bi bi-arrow-left"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card svc-card">
+          <div class="img-wrap"><img src="images/tow.svg" alt="ونش"></div>
+          <div class="card-body text-center p-4">
+            <h5>ونش</h5>
+            <p class="text-muted small">اطلب ونش وحدد السعر، والسواقين يبعتولك عروضهم وإنت تختار.</p>
+            <a href="auth.html" class="more">اطلب الخدمة <i class="bi bi-arrow-left"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card svc-card">
+          <div class="img-wrap"><img src="images/parts.svg" alt="قطع غيار"></div>
+          <div class="card-body text-center p-4">
+            <h5>قطع الغيار</h5>
+            <p class="text-muted small">المحلات بترفع قطعها وإنت تطلب اللي محتاجه لحد عندك.</p>
+            <a href="auth.html" class="more">اطلب الخدمة <i class="bi bi-arrow-left"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== إزاي بيشتغل ===== -->
+  <section class="py-5" style="background:#fff">
+    <div class="container">
+      <div class="section-title"><h2>إزاي بيشتغل؟</h2></div>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="step"><div class="num">1</div><h5 class="fw-bold">سجّل واختار الخدمة</h5><p class="mb-0 small">اعمل حساب في ثواني واختار اللي محتاجه.</p></div></div>
+        <div class="col-md-4"><div class="step"><div class="num">2</div><h5 class="fw-bold">حدد موقعك</h5><p class="mb-0 small">اكتب عنوانك ووصف المشكلة.</p></div></div>
+        <div class="col-md-4"><div class="step"><div class="num">3</div><h5 class="fw-bold">استنى المساعدة</h5><p class="mb-0 small">اتابع طلبك لحد ما المساعدة توصلك.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== عن المشروع ===== -->
+  <section class="container py-5 my-4" id="about">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6"><div class="about-img"><img src="images/WhatsApp Image 2026-10-25 at 10.03.34 PM.png" class="img-fluid w-100" alt="عن المشروع"></div></div>
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-3" style="color:var(--navy)">عن المشروع</h2>
+        <p><b>Smart Roadside Assistance Services</b> منصة بتجمع في مكان واحد كل اللي سواق العربية بيحتاجه لما عربيته تعطل في الطريق: ميكانيكي متنقل بعربيته، وونش، ومحلات قطع غيار.</p>
+        <ul class="list-unstyled check-list">
+          <li><i class="bi bi-check-circle-fill text-success"></i> وصول سريع لحد مكانك</li>
+          <li><i class="bi bi-check-circle-fill text-success"></i> أسعار الونش بالعروض زي إن درايف</li>
+          <li><i class="bi bi-check-circle-fill text-success"></i> طلب قطع الغيار أونلاين</li>
+        </ul>
+        <p class="text-muted small mb-0">مشروع تخرج</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== آراء العملاء ===== -->
+  <section class="py-5" style="background:#fff">
+    <div class="container">
+      <div class="section-title"><h2>آراء العملاء</h2></div>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="review"><div class="stars mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p>العربية وقفت بيا على الطريق السريع والميكانيكي وصل في 15 دقيقة. خدمة ممتازة!</p><b>— أحمد محمد</b></div></div>
+        <div class="col-md-4"><div class="review"><div class="stars mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p>فكرة الونش بالعروض وفرت عليا فلوس كتير، اخترت أحسن سعر.</p><b>— محمود علي</b></div></div>
+        <div class="col-md-4"><div class="review"><div class="stars mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div><p>طلبت بطارية جديدة ووصلتلي لحد البيت. موقع سهل وبسيط.</p><b>— سارة أحمد</b></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== تواصل معنا ===== -->
+  <section class="container py-5 my-4" id="contact">
+    <div class="section-title"><h2>تواصل معنا</h2></div>
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="contact-item"><i class="bi bi-telephone-fill"></i><div><small class="d-block opacity-75">اتصل بينا</small><b>01000000000</b></div></div>
+        <div class="contact-item"><i class="bi bi-envelope-fill"></i><div><small class="d-block opacity-75">الإيميل</small><b>info@smartroadside.com</b></div></div>
+        <div class="contact-item"><i class="bi bi-geo-alt-fill"></i><div><small class="d-block opacity-75">العنوان</small><b>مصر</b></div></div>
+        <div class="social d-flex gap-2 mt-3">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <form class="card p-4 demo-form" data-msg="وصلت رسالتك، هنرد عليك قريب ✅">
+          <div class="row g-3">
+            <div class="col-md-6"><input class="form-control" placeholder="الاسم" required></div>
+            <div class="col-md-6"><input class="form-control" placeholder="رقم الموبايل" required></div>
+            <div class="col-12"><textarea class="form-control" rows="4" placeholder="رسالتك" required></textarea></div>
+          </div>
+          <button class="btn btn-accent mt-3 px-5 align-self-start">إرسال</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== الفوتر ===== -->
+  <footer class="footer py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2 small">
+      <div>Smart Roadside Assistance Services &copy; 2026 — مشروع تخرج</div>
+      <div class="d-flex gap-3">
+        <a href="index.html">الرئيسية</a><a href="index.html#services">الخدمات</a><a href="index.html#contact">تواصل معنا</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
